@@ -1,0 +1,12 @@
+h1{
+  color: red;text-align: center;
+}
+nav{
+    float: right; text-decoration: none; color: brown;
+}
+#contact{
+  color: blue; text-align: center;
+}
+button{
+    background-color: blueviolet; color: blue;
+}

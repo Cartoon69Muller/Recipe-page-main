@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-color: hsl(0, 0%, 100%);
+    width: 40%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+body{
+    margin-left: 10%;
+    background-color: antiquewhite;
+}
+img{
+    width: 400px;
+    height: 200px;
+    border-radius: 20px;
+}
+.Preparation{
+    background-color: pink;
+    padding: 4%;
+    margin: 0;
+    border-radius: 10px;
+}
+ul li::marker {
+  color: brown;
+}
+.Ingredients{
+    padding: 4%;
+    border-bottom: 1px solid;
+}
+h3{
+    color: brown;
+}
+h4{
+    color: brown;
+}
+ol li::marker{
+    color: brown;
+}
+.Instructions{
+    padding: 4%;
+    border-bottom: 1px solid;
+}
+h5{
+    color: brown;
+}
+.Nutrition{
+    padding: 4%;
+}
+table{ font-family: arial, sans-serif;
+    /* border-collapse: collapse; */
+    width: 80%;
+    border: 2px 
+}
+td,th{
+    padding-bottom: 8px;
+    border-bottom: 1px solid;
+}
+  th{
+
+    color:  hsl(14, 45%, 36%);
+  }
+ul{
+ margin-left: 5%;
+}
+ol{
+    margin-left: 6%;
+}

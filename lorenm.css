@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin-left: 9%;
+    background-color: antiquewhite;
+}
+img{
+    width: 350px;
+    height: 200px;
+    border-radius: 20px;
+}
+.costain{
+    background-color: hsl(0, 0%, 100%);
+    margin: auto;
+    padding: 30px;
+    width: 40%;
+
+}
+.Preparation{
+    background-color: hsla(31, 53%, 90%, 0.2);
+    padding: 5%;
+    margin: 0;
+    border-radius: 10px;
+}
+h3,h4,h5{
+    color: blue;
+}
+.Ingredients{
+    padding: 4%;
+
+}
+.Nutrition{
+    padding: 4%;
+
+}
+table{
+    width: 80%;
+    border: 2px;
+}
+th,td{
+    padding-bottom: 8px;
+    border-bottom: 1px solid;
+
+}
+ol{
+  margin-left: 6%;
+}
+ul{
+    margin-left: 5%; 
+}
+th{
+    color:  hsl(14, 45%, 36%);
+}
+.Instructions{
+    padding: 4%;
+}
+ol ::marker{
+    color: brown;
+}
+ul ::marker{
+    color: brown;
+}
